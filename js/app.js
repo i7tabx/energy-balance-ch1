@@ -104,7 +104,7 @@
     if (E.onRoute) E.onRoute(page, main);
     const vis = visible(), i = vis.indexOf(page);
     const prev = vis[i - 1], next = vis[i + 1];
-    main.insertAdjacentHTML('beforeend', `<nav class="pager">${prev ? `<a href="#/${prev.id}"><small>السابق</small>${prev.title}</a>` : '<span></span>'}${next ? `<a class="next" href="#/${next.id}"><small>التالي</small>${next.title}</a>` : '<span></span>'}</nav>`);
+    main.insertAdjacentHTML('beforeend', `<nav class="pager">${prev ? `<a href="#/${prev.id}"><small>السابق</small>${prev.title}</a>` : '<span></span>'}${next ? `<a class="next" href="#/${next.id}"><small>التالي</small>${next.title}</a>` : '<span></span>'}</nav><footer class="site-credit"><span>إعداد وتصميم</span> <b>حسين علي</b> <span class="h" dir="ltr">@undrvs</span> <span class="c" dir="ltr">© 2026</span></footer>`);
     E.renderMath(main);
     E.bidi(main);
     mountModels(main);
