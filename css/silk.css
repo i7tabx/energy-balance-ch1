@@ -190,3 +190,14 @@ body[data-route="home"] .fab { display: none; }
 .site-credit b { color: var(--fg); font-weight: 700; }
 .site-credit .h { font-family: var(--f-ui); font-weight: 600; background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .site-credit .c { font-family: var(--f-ui); font-size: .8rem; }
+
+#insights .scroll-cue a.h, #insights .dialog-credit a.h, #insights .m-credit a.h { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.45); }
+#insights .scroll-cue a.h:hover, #insights .m-credit a.h:hover { border-bottom-color: #fff; }
+.site-credit a.h { text-decoration: none; }
+.site-credit a.h:hover { filter: brightness(1.15); }
+/* phone cover: the vertical credit is hidden there, so show it under the description */
+#insights .m-credit { display: none; }
+@media (max-width: 768px) {
+  #insights .m-credit { display: block; direction: rtl; text-align: right; justify-self: start; font-family: "IBM Plex Sans Arabic", var(--f); font-size: 12.5px; font-weight: 400; color: var(--dim); margin-top: -6px; }
+  #insights .m-credit b { color: #fff; font-weight: 600; }
+}
