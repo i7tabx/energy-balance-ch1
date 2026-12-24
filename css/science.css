@@ -60,10 +60,4 @@ h2::after { content: ""; position: absolute; bottom: -1px; inset-inline-start: 0
 #drawer .arcgrp::before, #drawer .arcgrp::after { display: none; }
 .arc-line { border-inline-start-color: var(--accent); }
 
-/* ---- plan page accents ---- */
-#plan3 .p3-count { border-color: var(--accent); }
-#plan3 .p3-count b { color: var(--accent); font-family: var(--mono); }
-.p3-day.today { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-.blk .tm .ltr, .p3-reward .tm .ltr { font-family: var(--mono); font-weight: 600; }
-
 @media print { body { background-image: none; } }

@@ -111,10 +111,10 @@ ${a.n < 3 ? `<a class="btn" href="#/arc${a.n + 1}" style="display:inline-block;t
 
   // ---------- order pages: start, then each arc (cover + missions) ----------
   const byId = id => E.pages.find(p => p.id === id);
-  const order = ['home', 'plan3', 'final'];
+  const order = ['home', 'final'];
   E.ARCS.forEach(a => { order.push('arc' + a.n); a.missions.forEach(m => order.push(m[0])); });
   E.ARCS.forEach(a => a.missions.forEach(m => { const p = byId(m[0]); if (p) { p.group = `الوحدة ${a.n} · ${a.name}`; p.arc = a.n; } }));
-  ['home', 'plan3', 'final'].forEach(id => { const p = byId(id); if (p) p.group = 'البداية'; });
+  ['home', 'final'].forEach(id => { const p = byId(id); if (p) p.group = 'البداية'; });
   const rest = E.pages.filter(p => !order.includes(p.id));
   const sorted = order.map(byId).filter(Boolean).concat(rest);
   E.pages.length = 0; sorted.forEach(p => E.pages.push(p));
