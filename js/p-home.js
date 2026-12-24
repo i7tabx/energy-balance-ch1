@@ -3,11 +3,9 @@
   E.page({
     id: 'home', group: 'البداية', title: 'الرئيسية', scope: 'quiz',
     render: () => R`
-<section class="arc-hero sci-hero home-hero" style="--arc:#2457d6;--u-c:#2457d6"><figure class="sci-fig">${E.figure(1)}</figure>
-<div class="arc-in"><span class="arc-k">CHAPTER 1 · FINAL</span><h1>موازنة الطاقة<small>Energy Balance · Chapter 1 (to p. 58)</small></h1>
-<div class="math">\[Q - W_s = \Delta\dot H + \Delta KE + \Delta PE\]</div>
-<p>دليل دراسي للفصل الأول كامل: شرح عربي، وكل أمثلة الكتاب محلولة خطوة خطوة، وأسئلة السنين، وبنك أسئلة تفاعلي. المادة مقسمة لـ <b>3 وحدات</b>، وقبل كل موضوع استراتيجية: الهدف، وشلون تعرفه بالسؤال، والخطوات، والفخاخ.</p>
-<div class="row" style="gap:8px"><a class="btn" href="#/arc1" style="text-decoration:none">ابدأ الوحدة 1 ←</a><a class="btn ghost" href="#/final" style="text-decoration:none">خطة الفاينل</a></div></div></section>
+<h2 id="home-start">المادة بـ 3 وحدات</h2>
+<p class="home-lead">قبل كل موضوع استراتيجية: الهدف، وشلون تعرفه بالسؤال، والخطوات، والفخاخ. وكل المادة تدور حول قانون واحد:</p>
+<div class="math home-eq">\[Q - W_s = \Delta\dot H + \Delta KE + \Delta PE\]</div>
 
 <div class="arcs">
 ${(E.ARCS || []).map(a => { const pr = E.arcProgress ? E.arcProgress(a.n) : { d: 0, t: 0 }; return `<a class="arccard" href="#/arc${a.n}" style="--arc:${a.color}"><span class="arc-k">UNIT ${a.key}</span><b>${a.name}</b><small class="ltr en-sub">${a.en}</small><small>${a.sub}</small><span class="arc-bar"><i style="width:${pr.t ? pr.d / pr.t * 100 : 0}%"></i></span><small>${a.missions.length} مواضيع · ${pr.d}/${pr.t} أمثلة</small></a>`; }).join('')}

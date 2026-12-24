@@ -98,6 +98,8 @@
     const id = (location.hash.match(/^#\/([\w-]+)/) || [])[1] || 'home';
     let page = E.pages.find(p => p.id === id) || E.pages[0];
     main.innerHTML = page.render();
+    document.body.dataset.route = page.id;
+    if (page.id === 'home') dispatchEvent(new Event('silk:home'));
     if (E.strategyFor) E.strategyFor(page.id, main);
     if (E.onRoute) E.onRoute(page, main);
     const vis = visible(), i = vis.indexOf(page);

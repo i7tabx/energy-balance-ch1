@@ -3,26 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0410">
 <title>موازنة الطاقة — الفصل الأول | دليل دراسي</title>
 <meta name="description" content="موقع دراسة تفاعلي لموازنة الطاقة (Energy Balance) — الفصل الأول، شرح عربي وحل كل أسئلة السنين.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-<link rel="stylesheet" href="css/style.css?v=2">
-<link rel="stylesheet" href="css/science.css?v=2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232457d6'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3E%CE%94H%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/silk.css?v=3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b0225f'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3E%CE%94H%3C/text%3E%3C/svg%3E">
 <script>
-  try { var t = localStorage.getItem('eb_theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  var t = 'dark'; try { t = localStorage.getItem('eb_theme') || 'dark'; } catch (e) {}
+  document.documentElement.dataset.theme = t;
   document.documentElement.dataset.mode = 'mid';
 </script>
 </head>
-<body>
+<body data-route="home">
+<section id="insights" dir="ltr" lang="en" aria-labelledby="insights-title">
+  <canvas aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a href="#/home" class="lbl" data-in><b>Energy</b> <span class="l">Balance</span></a>
+    <nav class="nav" aria-label="الوحدات">
+      <a href="#/arc1" class="lbl" data-in lang="ar">الأساسيات</a>
+      <a href="#/arc2" class="lbl" data-in lang="ar">الإنثالبي وتغير الطور</a>
+      <a href="#/arc3" class="lbl" data-in lang="ar">النظري</a>
+      <a href="#/exams" class="lbl" data-in lang="ar">أسئلة السنين</a>
+      <a href="#/arc1" class="lbl pill" data-in lang="ar">ابدأ الدراسة</a>
+    </nav>
+    <div class="mobile-actions" data-in>
+      <a href="#/arc1" class="lbl pill" lang="ar">ابدأ</a>
+      <button class="insights-burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="ondine-mobile-nav">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="mobile-dialog" id="ondine-mobile-nav" aria-label="القائمة">
+    <div class="insights-nav-head">
+      <span class="lbl"><b>Energy</b> <span class="l">Balance</span></span>
+      <button type="button" class="insights-nav-close" aria-label="إغلاق القائمة" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+    <nav class="insights-nav-list" aria-label="الوحدات">
+      <a class="lbl" href="#/arc1" lang="ar">الوحدة 1 · الأساسيات</a><a class="lbl" href="#/arc2" lang="ar">الوحدة 2 · الإنثالبي وتغير الطور</a><a class="lbl" href="#/arc3" lang="ar">الوحدة 3 · النظري والامتحانات</a><a class="lbl" href="#/exams" lang="ar">أسئلة السنين</a><a class="lbl" href="#/quizbank" lang="ar">بنك الأسئلة</a><a class="lbl pill" href="#/arc1" lang="ar">ابدأ الدراسة</a>
+    </nav>
+  </dialog>
+
+  <span class="scroll-cue" aria-hidden="true" data-in>Chapter 1</span>
+  <span class="star" aria-hidden="true"><img class="ondine-star-rest" src="data:image/webp;base64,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" width="100" height="100" alt="" draggable="false"><svg viewBox="-50 -50 100 100"><g class="arms"></g></svg></span>
+
+  <div class="foot">
+    <h1 id="insights-title" class="word">Energy</h1>
+    <span class="arrow" aria-hidden="true" data-arrow><svg viewBox="0 0 60 14"><path d="M0 7h58M51 1l7 6-7 6"/></svg></span>
+    <p class="para" data-para lang="ar"><b>موازنة الطاقة · الفصل الأول.</b> دليل دراسي تفاعلي للمادة كاملة لحد صفحة 58: شرح عربي، وكل أمثلة الكتاب محلولة خطوة خطوة، وأسئلة السنين، وبنك أسئلة. ابدأ بالوحدة الأولى وامشِ بالترتيب.</p>
+  </div>
+</section>
+
 <header class="topbar">
   <button class="iconbtn" id="menuBtn" aria-label="القائمة">
     <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
   </button>
-  <a class="brand" href="#/home"><span class="logo">ΔH</span>موازنة الطاقة <span>Ch.1</span></a>
+  <a class="brand" href="#/home"><span class="bw" dir="ltr"><b>Energy</b> <span>Balance</span></span> <span>Ch.1</span></a>
   <button class="iconbtn" id="themeBtn" aria-label="الوضع الليلي">
     <svg viewBox="0 0 24 24" width="22" height="22"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
   </button>
@@ -51,26 +94,29 @@
 
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<script defer src="js/steam.js?v=2"></script>
-<script defer src="js/haywood.js?v=2"></script>
-<script defer src="js/cptable.js?v=2"></script>
-<script defer src="js/core.js?v=2"></script>
-<script defer src="js/science.js?v=2"></script>
-<script defer src="js/tour.js?v=2"></script>
-<script defer src="js/p-home.js?v=2"></script>
-<script defer src="js/p-final.js?v=2"></script>
-<script defer src="js/p-11.js?v=2"></script>
-<script defer src="js/p-tables.js?v=2"></script>
-<script defer src="js/p-12.js?v=2"></script>
-<script defer src="js/p-14.js?v=2"></script>
-<script defer src="js/p-16.js?v=2"></script>
-<script defer src="js/p-midplan.js?v=2"></script>
-<script defer src="js/p-exams.js?v=2"></script>
-<script defer src="js/p-review.js?v=2"></script>
-<script defer src="js/p-strat.js?v=2"></script>
-<script defer src="js/models.js?v=2"></script>
-<script defer src="js/models2.js?v=2"></script>
-<script defer src="js/models3.js?v=2"></script>
-<script defer src="js/app.js?v=2"></script>
+<script defer src="js/steam.js?v=3"></script>
+<script defer src="js/haywood.js?v=3"></script>
+<script defer src="js/cptable.js?v=3"></script>
+<script defer src="js/core.js?v=3"></script>
+<script defer src="js/science.js?v=3"></script>
+<script defer src="js/tour.js?v=3"></script>
+<script defer src="js/p-home.js?v=3"></script>
+<script defer src="js/p-final.js?v=3"></script>
+<script defer src="js/p-11.js?v=3"></script>
+<script defer src="js/p-tables.js?v=3"></script>
+<script defer src="js/p-12.js?v=3"></script>
+<script defer src="js/p-14.js?v=3"></script>
+<script defer src="js/p-16.js?v=3"></script>
+<script defer src="js/p-midplan.js?v=3"></script>
+<script defer src="js/p-exams.js?v=3"></script>
+<script defer src="js/p-review.js?v=3"></script>
+<script defer src="js/p-strat.js?v=3"></script>
+<script defer src="js/models.js?v=3"></script>
+<script defer src="js/models2.js?v=3"></script>
+<script defer src="js/models3.js?v=3"></script>
+<script defer src="js/app.js?v=3"></script>
+<script defer src="silk/gsap.min.js"></script>
+<script defer src="silk/ondine-fx.js?v=1"></script>
+<script defer src="silk/silk.js?v=1"></script>
 </body>
 </html>
