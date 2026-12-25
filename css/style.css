@@ -345,3 +345,30 @@ label.fld small { font-weight: 400; color: var(--muted); }
 .strat dt { color: var(--arc, var(--accent)); }
 #drawer .arcgrp { display: block; margin: 12px 6px 4px; padding: 14px 10px 8px; border-radius: 10px; color: #fff; text-decoration: none; font-weight: 800; background: linear-gradient(0deg, rgba(8,9,14,.88), rgba(8,9,14,.35)), var(--img) center 30% / cover no-repeat; }
 .home-hero { min-height: 300px; }
+
+/* ---- 1.6 interactive psychrometric chart (ported from Mhassan Abbas's calculator) ---- */
+.psy-in label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; font-size: .9rem; }
+.psy-pair { align-items: flex-end; margin-bottom: 8px; }
+.psy-in .iw { position: relative; display: block; }
+.psy-in .iw input { width: 100%; padding-right: 66px; box-sizing: border-box; font-size: 1.02rem; }
+.psy-in .iw em { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); opacity: .65; font-style: normal; direction: ltr; font-size: .85rem; pointer-events: none; }
+.psy-err { color: var(--bad); min-height: 1.2em; font-size: .9rem; }
+.psy-res { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 10px 0; }
+.psy-res div { background: var(--card); border: 1px solid var(--line); border-inline-start: 3px solid var(--accent); border-radius: 10px; padding: 8px 10px; font-size: .82rem; color: var(--muted); }
+.psy-res b { display: block; direction: ltr; text-align: right; color: var(--fg); font-size: 1rem; }
+.psy-tb { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.psy-tb span { display: flex; gap: 6px; direction: ltr; }
+.psy-tb .btn { min-width: 40px; }
+.psy-wrap { overflow: auto; border: 1px solid var(--line); border-radius: 10px; direction: ltr; }
+.psy-chart canvas { display: block; width: 100%; }
+.psy-chart canvas[data-chart] { touch-action: none; cursor: crosshair; }
+.psy-lg { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font-size: .78rem; direction: ltr; }
+.psy-lg span { display: inline-flex; align-items: center; gap: 5px; }
+.psy-lg i { width: 18px; height: 4px; border-radius: 2px; display: inline-block; }
+.psy-hint, .psy-note { color: var(--muted); font-size: .92rem; }
+.psy-steps { justify-content: space-between; align-items: center; margin: 10px 0 6px; }
+.psy-steps > *, .psy-modes > * { flex: 0 0 auto; }
+.psy-stepn { font-weight: 700; direction: ltr; color: var(--muted); }
+.psy-stepbox { background: var(--bg); border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); border-radius: 10px; padding: 10px 12px; min-height: 70px; line-height: 1.8; }
+.psy-modes { margin: 8px 0; }
+.psy-credit a { font-weight: 700; }

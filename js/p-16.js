@@ -31,6 +31,7 @@ ${E.table(['الخاصية', 'التعريف (بالإنكليزي مثل الك
   ['<b>Specific enthalpy</b>', 'Also called <b>heat content per unit mass</b>: the sum of the internal (heat) energy of the moist air, including the heat of the <b>air and water vapor</b> within. In the approximation of ideal gases, lines of constant enthalpy are <b>parallel to lines of constant wet-bulb</b> temperature.', 'kJ/kg هوا جاف'],
   ['<b>Specific volume</b>', 'Also called <b>inverse density</b>: volume per unit <b>mass</b> of the air sample. SI: <b>m³ per kg</b> of air; other unit: <b>ft³ per pound</b> of dry air.', 'm³/kg هوا جاف']
 ])}
+<div class="box info"><strong>📈 جرّب المخطط بنفسك</strong> بصفحة <a href="#/psy"><b>المخطط السايكرومتري التفاعلي</b></a>: حاسبة تطلع كل الخواص من أي خاصيتين، ومثال 1.22 خطوة بخطوة على المخطط، واستخدامات الغاز المثالي بالرطوبة، واختبار (من إعداد زميلنا محسن عباس).</div>
 <div class="box tip"><strong>🧠 حيلة الحفظ</strong> <b>Wet = Dry</b> فقط إذا الهوا <b>saturated (100% RH)</b>. و <b>humidity ratio</b> إله 3 أسماء ثانية: <b>moisture content، mixing ratio، specific humidity</b>.</div>
 
 <h2>أمثلة الكتاب</h2>
